@@ -1,0 +1,11 @@
+<h3 class="section-margin"><%= 'こころの叫び一覧' %></h3>
+
+<div class="posts content-padding">
+    <% @posts.each do |post| %>
+        <%= render post %>
+
+        <p>
+            <%= link_to "詳細", post %>
+        </p>
+    <% end %>
+</div>

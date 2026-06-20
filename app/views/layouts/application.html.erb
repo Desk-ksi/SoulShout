@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= content_for(:title) || "こころの叫び掲示板" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="manifest" href="/manifest.json">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_include_tag "application", "data-turbo-track": "reload", type: "module" %>
+  </head>
+
+ 
+  <body>
+  <div class="card">
+    <div class="card-header  text-center">
+      こころの叫び掲示板
+    </div> 
+
+    <div class="card-body">
+      <% if flash.now[:alert] %>
+        <div style="color: red;"><%= flash.now[:alert] %></div>
+      <% end %>
+      <%= yield %>
+    </div>
+
+    <div class="card-footer text-body-secondary text-center">
+        <%= link_to 'あなたの叫びを投稿する', new_post_path, class: "btn btn-secondary btn" %>
+        <%= link_to 'みんなの叫びを見る', posts_path, class: "btn btn-secondary btn" %>
+        <%= link_to 'トップページに戻る', top_index_path, class: "btn btn-secondary btn" %>
+    </div>
+    </div>
+  </div>
+
+  </body>
+</html>

@@ -1,0 +1,29 @@
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons';
+
+@import url('https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap');
+
+.image-wrapper{
+    position: relative;
+    display: inline-block
+}
+
+.sakebi-text{
+    position: absolute;
+    top: 15%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    /* 文字のデザイン */
+    font-family: 'RocknRoll One', serif;
+    color: rgb(69, 61, 61);
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.section-margin{
+    margin-bottom: 2rem;
+}
+
+.content-padding{
+    padding: 1.5rem;
+}

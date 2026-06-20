@@ -1,0 +1,18 @@
+<div id="<%= dom_id post %>">
+    <p>
+        <strong>こころの叫び：</strong><br><br>
+        <%= post.post %>
+    </p>
+    <br>
+    <p>
+        <strong>叫びたくなった状況：</strong><br>
+        <%= simple_format(post.description) %>
+    </p>
+    <br>
+
+    <p>
+        <strong>投稿日時：</strong><br>
+        <%= time_ago_in_words(post.created_at)%>
+    </p>
+
+</div>
