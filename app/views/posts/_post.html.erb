@@ -1,9 +1,10 @@
-<div id="<%= dom_id post %>">
+<div>
     <p>
         <strong>こころの叫び：</strong><br><br>
         <%= post.post %>
     </p>
-    <br>
+    <button class="button" data-text="<%= post.post %>">叫びをきく</button>
+    <br><br>
     <p>
         <strong>叫びたくなった状況：</strong><br>
         <%= simple_format(post.description) %>
