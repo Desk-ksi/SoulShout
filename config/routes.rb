@@ -15,5 +15,6 @@ Rails.application.routes.draw do
 
   resources :posts
   root 'top#index'
+  resources :users, only: %i[new create]
 
 end
